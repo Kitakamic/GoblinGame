@@ -1208,8 +1208,8 @@ packages:
     resolution: {integrity: sha512-BLrgEcRTwX2o6gGxGOCNyMvGSp35YofuYzw9h1IMTRmKqttAZZVU67bdb9Pr2vUHA8+j3i2tJfjO6C6+4myGTA==}
     engines: {node: 18 || 20 || >=22}
 
-  baseline-browser-mapping@2.11.46:
-    resolution: {integrity: sha512-Jk24mGVzPSBapc3c6BQYCfVl0utM/TSF2m45rv7N751py9N6Xyfu+gDyAXEUxxREstjLmpCgHq4ucYuQaP9BQQ==}
+  baseline-browser-mapping@2.11.47:
+    resolution: {integrity: sha512-DgQO4E9pKdgLSv5X5TutYIdi6tAgKmOPYHSw3QIIrGcJwuLRk6RiPSjiwhX99KLmXpJ8PCwRh4ROJAMedCgIWQ==}
     engines: {node: '>=6.0.0'}
     hasBin: true
 
@@ -1240,8 +1240,8 @@ packages:
     resolution: {integrity: sha512-yQbXgO/OSZVD2IsiLlro+7Hf6Q18EJrKSEsdoMzKePKXct3gvD8oLcOQdIzGupr5Fj+EDe8gO/lxc1BzfMpxvA==}
     engines: {node: '>=8'}
 
-  browserslist@4.30.0:
-    resolution: {integrity: sha512-t4ozzUM4hG9tl8A7aKwCVFmXBSbKDkYeduivsnuYQ50ZremInN4uYkxAq4AnwqLxOp03cC4cMf3Dl2VkCxOUEQ==}
+  browserslist@4.30.1:
+    resolution: {integrity: sha512-HgwQ8fqZzW2wTpHVOL9I2NB+cCNtwqidQvnFWLsGCCJv/un56bk1Wzh2fHJRsqtPxp7r88VqAW4Ktx7cXbvSKg==}
     engines: {node: ^6 || ^7 || ^8 || ^9 || ^10 || ^11 || ^12 || >=13.7}
     hasBin: true
 
@@ -1654,8 +1654,8 @@ packages:
     resolution: {integrity: sha512-KoGsH77uceU1N1dyTEYgHTsEk9aEpwraBlzGtgph/OiCX5v3S27h/uwqKi8K2QLxWNoHDKWE/jW0bWbQrwwSmQ==}
     engines: {node: '>=10.2.0'}
 
-  enhanced-resolve@5.27.3:
-    resolution: {integrity: sha512-2NjfiEb9rnQdwYRribMsOKy+XV7pCs4tMw3Irqmdfw6re4dHxGdTkrbdXH54kdkOy2SOPN191ORPDpWN4K9zQQ==}
+  enhanced-resolve@5.28.0:
+    resolution: {integrity: sha512-EgtAtmN3lRLQKxte2iXkH9Bfs/cvmd/t/gaCwwKEGVpJA9dBjeat0EjwmLmnVaVEamuCu69AZjah5ICmOxB6Ag==}
     engines: {node: '>=10.13.0'}
 
   entities@1.1.2:
@@ -2116,8 +2116,8 @@ packages:
     resolution: {integrity: sha512-T2UbfbBEF32wiepXIsMlTW9+dDYC6wMh/t/vYA4tuOMKqWz/n3vr1NFSxQiyP+zk2mXsoMA/i/7qV6LKut1t1A==}
     engines: {node: '>= 0.4'}
 
-  hast-util-sanitize@5.0.2:
-    resolution: {integrity: sha512-3yTWghByc50aGS7JlGhk61SPenfE/p1oaFeNwkOOyrscaOkMGrcW9+Cy/QAIOBpZxP1yqDIzFMR0+Np0i0+usg==}
+  hast-util-sanitize@5.1.0:
+    resolution: {integrity: sha512-Bo/1GdMa9xBJZbx0iZ/BQuT6a68t0W+WuO2Je/RENb5EMkrEv7B4XNpV93iAFJ5dFTtLjo/j7DZcmhV+hVpscQ==}
 
   hast-util-to-html@9.0.7:
     resolution: {integrity: sha512-HYNDA3qdnzUPitY/LcQm1nWs8z0cWFNH1Nz09jdI/tXifAqF7h3+jrLl4S/b9Mi4VSjn0Dsn54ctuTV6zhBthA==}
@@ -2443,12 +2443,12 @@ packages:
   js-tokens@9.0.1:
     resolution: {integrity: sha512-mxa9E9ITFOt0ban3j6L5MpjwegGz6lBQmM1IJkWeBZGcMxto50+eWdjC/52xDbS2vy0k7vIMK0Fe2wfL9OQSpQ==}
 
-  js-yaml@3.15.3:
-    resolution: {integrity: sha512-QsPdBRWuIiRWy9ig+QjZEKaDTc89F1q8fvfiT2ZKPEm0iZbIxsL3zeivFQY0qyGNIartbFz2UEm8RGgMU5mVBQ==}
+  js-yaml@3.16.1:
+    resolution: {integrity: sha512-GchxiaprixHMafHAfgVFV6IL6jG4g0WdtCtbXh1RmTrqKuCsvvnbmnHAIxjrcq2n5XM3vpU5RBrFKpR1aZlgCw==}
     hasBin: true
 
-  js-yaml@4.3.3:
-    resolution: {integrity: sha512-Ba8qCsNXxvfnGJyExbqwstn5IFwq8XC2HkzWmJasttDy0B+wDPhZ6CfwcSpSUcgjChic8VBPQG0yumFhofT0rQ==}
+  js-yaml@4.4.1:
+    resolution: {integrity: sha512-svwIS0SE9q6RonYg6FL30Xo+7Lia6Rr4/YcsYiOjxmxjiMQIiaAtB/qD8/8hgmyEJ+UM1eckVlHRbN9Ambu6VQ==}
     hasBin: true
 
   json-buffer@3.0.1:
@@ -2801,8 +2801,8 @@ packages:
   minimist@1.2.8:
     resolution: {integrity: sha512-2yyAR8qBkN3YuheJanUpWC5U3bb5osDywNB8RzDVlDwDHbocAJveqqj1u8+SVD7jkWT4yvsHCpWqqWqAxb0zCA==}
 
-  minimizer-webpack-plugin@5.16.3:
-    resolution: {integrity: sha512-zNLr2mFgEdxh82a73iYXiTWcEPAJwUwDxcwVIjOchnVeqmD+MGaLTrdNfVAZp3+I5j0GGFMV0kGcZ5T5W3kk8A==}
+  minimizer-webpack-plugin@5.17.0:
+    resolution: {integrity: sha512-OulhruGZ9Ea4OE6kkVO1XGLCQ+F3H54f48IzSdVSjedZ30WEWDBmsggZ12rwjQ9Lhoc9GHO8q7lPst3mzmwC5w==}
     engines: {node: '>= 10.13.0'}
     peerDependencies:
       '@minify-html/node': '*'
@@ -3202,8 +3202,8 @@ packages:
     resolution: {integrity: sha512-cdGef/drWFoydD1JsMzuFf8100nZl+GT+yacc2bEced5f9Rjk4z+WtFUTBu9PhOi9j/jfmBPu0mMEY4wIdAF8A==}
     engines: {node: '>= 0.6.0'}
 
-  property-information@7.2.0:
-    resolution: {integrity: sha512-IAtzIB6sUiWaJYrX9smp3V46pBGbBeLFRGdh25kg1334VcBlD8HzhPeNIWQH9zhGmo2itIe25EHt9dQP7G5hmg==}
+  property-information@7.3.0:
+    resolution: {integrity: sha512-FgqdWU/LaAnECmjJoPmT9wlQ1llKqFQzVFMh76GguyZogky9bVX3U0Fj3V3YKR7REr06MxAgtKBl9WMVLPu6rQ==}
 
   proxy-from-env@1.1.0:
     resolution: {integrity: sha512-D+zkORCbA9f1tdWRK0RaCR3GPv50cMxcrz4X8k5LTSUD1Dkw47mKJEZQNunItRTkWwgtaUSo1RVFRIG9ZXiFYg==}
@@ -3927,8 +3927,8 @@ packages:
       typescript:
         optional: true
 
-  watchpack@2.8.1:
-    resolution: {integrity: sha512-mZ6sbis7A4vftGDR/uoFvAveEMnang//rKk2WB0B34GtXt+p6yMS7lx23s7BozLpFRPlvHoLhjgI6CXns7w5Pg==}
+  watchpack@2.9.2:
+    resolution: {integrity: sha512-2LsGBaopNTSqfvBaIOif5IIcccNPAKzI6foWNZmmsuVgtE5E2bgvQsAGo2TUPkjCNrYGYAue+Zer3779lyqc4Q==}
     engines: {node: '>=10.13.0'}
 
   webpack-cli@6.0.1:
@@ -4130,7 +4130,7 @@ snapshots:
       globals: 14.0.0
       ignore: 5.3.2
       import-fresh: 3.3.1
-      js-yaml: 4.3.3
+      js-yaml: 4.4.1
       minimatch: 3.1.5
       strip-json-comments: 3.1.1
     transitivePeerDependencies:
@@ -4299,7 +4299,7 @@ snapshots:
   '@tailwindcss/node@4.3.5':
     dependencies:
       '@jridgewell/remapping': 2.3.5
-      enhanced-resolve: 5.27.3
+      enhanced-resolve: 5.28.0
       jiti: 2.7.0
       lightningcss: 1.33.0
       magic-string: 1.5.4
@@ -4991,7 +4991,7 @@ snapshots:
 
   autoprefixer@10.7.1(postcss@8.5.35):
     dependencies:
-      browserslist: 4.30.0
+      browserslist: 4.30.1
       caniuse-lite: 1.0.30001835
       fraction.js: 5.3.4
       picocolors: 1.1.1
@@ -5023,7 +5023,7 @@ snapshots:
 
   balanced-match@4.0.4: {}
 
-  baseline-browser-mapping@2.11.46: {}
+  baseline-browser-mapping@2.11.47: {}
 
   batch@0.6.1: {}
 
@@ -5048,13 +5048,13 @@ snapshots:
     dependencies:
       fill-range: 7.1.1
 
-  browserslist@4.30.0:
+  browserslist@4.30.1:
     dependencies:
-      baseline-browser-mapping: 2.11.46
+      baseline-browser-mapping: 2.11.47
       caniuse-lite: 1.0.30001835
       electron-to-chromium: 1.5.518
       node-releases: 2.0.72
-      update-browserslist-db: 1.4.1(browserslist@4.30.0)
+      update-browserslist-db: 1.4.1(browserslist@4.30.1)
 
   buffer-from@1.1.2: {}
 
@@ -5264,7 +5264,7 @@ snapshots:
     dependencies:
       env-paths: 2.2.1
       import-fresh: 3.3.1
-      js-yaml: 4.3.3
+      js-yaml: 4.4.1
       parse-json: 5.2.0
     optionalDependencies:
       typescript: 6.0.0-dev.20250807
@@ -5526,7 +5526,7 @@ snapshots:
       - supports-color
       - utf-8-validate
 
-  enhanced-resolve@5.27.3:
+  enhanced-resolve@5.28.0:
     dependencies:
       graceful-fs: 4.2.12
       tapable: 2.3.6
@@ -5682,7 +5682,7 @@ snapshots:
   eslint-plugin-better-tailwindcss@3.8.0(eslint@9.39.5(jiti@2.7.0))(tailwindcss@4.3.5):
     dependencies:
       '@eslint/css-tree': 3.6.9
-      enhanced-resolve: 5.27.3
+      enhanced-resolve: 5.28.0
       eslint: 9.39.5(jiti@2.7.0)
       jiti: 2.7.0
       postcss: 8.5.35
@@ -5924,7 +5924,7 @@ snapshots:
 
   front-matter@4.0.2:
     dependencies:
-      js-yaml: 3.15.3
+      js-yaml: 3.16.1
 
   fs-extra@11.4.1:
     dependencies:
@@ -6050,10 +6050,11 @@ snapshots:
     dependencies:
       function-bind: 1.1.2
 
-  hast-util-sanitize@5.0.2:
+  hast-util-sanitize@5.1.0:
     dependencies:
       '@types/hast': 3.0.5
       '@ungap/structured-clone': 1.4.1
+      property-information: 7.3.0
       unist-util-position: 5.0.0
 
   hast-util-to-html@9.0.7:
@@ -6065,7 +6066,7 @@ snapshots:
       hast-util-whitespace: 3.0.0
       html-void-elements: 3.0.0
       mdast-util-to-hast: 13.2.2
-      property-information: 7.2.0
+      property-information: 7.3.0
       space-separated-tokens: 2.0.2
       stringify-entities: 4.0.5
       zwitch: 2.0.4
@@ -6456,12 +6457,12 @@ snapshots:
 
   js-tokens@9.0.1: {}
 
-  js-yaml@3.15.3:
+  js-yaml@3.16.1:
     dependencies:
       argparse: 1.0.10
       esprima: 4.0.1
 
-  js-yaml@4.3.3:
+  js-yaml@4.4.1:
     dependencies:
       argparse: 2.0.1
 
@@ -6876,7 +6877,7 @@ snapshots:
 
   minimist@1.2.8: {}
 
-  minimizer-webpack-plugin@5.16.3(postcss@8.5.35)(webpack@5.114.5):
+  minimizer-webpack-plugin@5.17.0(postcss@8.5.35)(webpack@5.114.5):
     dependencies:
       jest-worker: 27.5.1
       schema-utils: 4.8.8(webpack@5.114.5)
@@ -7242,7 +7243,7 @@ snapshots:
 
   process@0.11.10: {}
 
-  property-information@7.2.0: {}
+  property-information@7.3.0: {}
 
   proxy-from-env@1.1.0: {}
 
@@ -7297,7 +7298,7 @@ snapshots:
   remark-html@16.0.1:
     dependencies:
       '@types/mdast': 4.0.4
-      hast-util-sanitize: 5.0.2
+      hast-util-sanitize: 5.1.0
       hast-util-to-html: 9.0.7
       mdast-util-to-hast: 13.2.2
       unified: 11.0.6
@@ -7656,7 +7657,7 @@ snapshots:
       css-select-base-adapter: 0.1.1
       css-tree: 1.0.0-alpha.37
       csso: 4.2.0
-      js-yaml: 3.15.3
+      js-yaml: 3.16.1
       mkdirp: 0.5.6
       object.values: 1.2.1
       sax: 1.2.4
@@ -7749,7 +7750,7 @@ snapshots:
   tsconfig-paths-webpack-plugin@4.2.0:
     dependencies:
       chalk: 4.1.2
-      enhanced-resolve: 5.27.3
+      enhanced-resolve: 5.28.0
       tapable: 2.3.6
       tsconfig-paths: 4.2.0
 
@@ -7958,9 +7959,9 @@ snapshots:
       '@unrs/resolver-binding-win32-ia32-msvc': 1.13.0
       '@unrs/resolver-binding-win32-x64-msvc': 1.13.0
 
-  update-browserslist-db@1.4.1(browserslist@4.30.0):
+  update-browserslist-db@1.4.1(browserslist@4.30.1):
     dependencies:
-      browserslist: 4.30.0
+      browserslist: 4.30.1
       escalade: 3.2.0
       picocolors: 1.1.1
 
@@ -8023,7 +8024,7 @@ snapshots:
     dependencies:
       chalk: 4.1.2
       hash-sum: 2.0.0
-      watchpack: 2.8.1
+      watchpack: 2.9.2
       webpack: 5.114.5(postcss@8.5.35)(webpack-cli@6.0.1)
     optionalDependencies:
       vue: 3.5.49(typescript@6.0.0-dev.20250807)
@@ -8060,7 +8061,7 @@ snapshots:
     optionalDependencies:
       typescript: 6.0.0-dev.20250807
 
-  watchpack@2.8.1:
+  watchpack@2.9.2:
     dependencies:
       graceful-fs: 4.2.12
 
@@ -8105,16 +8106,16 @@ snapshots:
       '@webassemblyjs/ast': 1.14.1
       '@webassemblyjs/wasm-edit': 1.14.1
       '@webassemblyjs/wasm-parser': 1.14.1
-      browserslist: 4.30.0
+      browserslist: 4.30.1
       chrome-trace-event: 1.0.4
-      enhanced-resolve: 5.27.3
+      enhanced-resolve: 5.28.0
       events: 3.3.0
       graceful-fs: 4.2.12
       mime-db: 1.54.0
-      minimizer-webpack-plugin: 5.16.3(postcss@8.5.35)(webpack@5.114.5)
+      minimizer-webpack-plugin: 5.17.0(postcss@8.5.35)(webpack@5.114.5)
       schema-utils: 4.8.8(webpack@5.114.5)
       tapable: 2.3.6
-      watchpack: 2.8.1
+      watchpack: 2.9.2
       webpack-sources: 3.8.1
     optionalDependencies:
       webpack-cli: 6.0.1(webpack@5.114.5)
